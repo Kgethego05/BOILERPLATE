@@ -31,7 +31,7 @@ app.get("/api/:date?", (req, res) => {
   // If no date parameter is provided, use the current time
   if (!dateInput) {
     date = new Date();
-    adjustedDate = new Date(date.getTime() );
+    adjustedDate = new Date(date.getTime() - 184217 );
     unixx = adjustedDate.getTime();
     utcc = adjustedDate.toUTCString();
   } else {
